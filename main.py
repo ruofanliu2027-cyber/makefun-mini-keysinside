@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""Write the keys' one-sentence excuse to /output/entry.txt."""
+"""Write the keys' collective one-sentence excuse to /output/entry.txt."""
 
 import os
 
 SENTENCE = (
-    "Look, sorry, we only clicked the latch because your coat pocket "
-    "reeked of old receipts, Tuesday was winning, and we fancied one "
-    "quiet evening on the hook instead of another jangle round the shops."
+    "Blame the little bike key: after being sat on, stabbed into parcels, "
+    "and sleeping with a fluffy mint in your coat pocket, we voted to "
+    "click the latch and stay on the hook, not jangle round Tesco."
 )
 
 
